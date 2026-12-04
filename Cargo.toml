@@ -2,8 +2,12 @@
 name = "soyo-argb"
 version = "0.1.0"
 edition = "2024"
-description = "Controle de iluminação ARGB da SOYO B550M (SONiX 0c45:7125) no Linux"
+description = "Linux port of the SOYO B550M ARGB LED control software (SONiX 0c45:7125)"
 license = "MIT"
+readme = "README.md"
+repository = "https://github.com/Guilherme-AVVO/b550m-soyo-argb"
+keywords = ["argb", "led", "linux", "hid", "soyo"]
+categories = ["command-line-utilities", "hardware-support"]
 
 [dependencies]
 anyhow = "1.0.104"
